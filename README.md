@@ -33,3 +33,12 @@ I believe in learning by building, solving problems, and continuously improving 
   - Backend development
   - REST APIs
   - FastAPI
+
+📈 Interests<br>
+  - Backend Development
+  - Software Engineering
+  - Python Automation
+  - Financial Technology (FinTech)
+  - Quantitative Development
+  - Financial Markets
+  - Data and Problem-Solving
