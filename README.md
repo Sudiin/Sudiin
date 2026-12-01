@@ -9,10 +9,37 @@ Currently focused on strengthening my Python fundamentals, building practical pr
 I believe in learning by building, solving problems, and continuously improving my skills through practical work.
 
 🎯 About Me
-  </t>🎓 Pursuing a Bachelor of Computer Applications (BCA) <br>
-  </t>💻 Currently focused on Python programming and software development<br>
-  </t>🌱 Learning object-oriented programming, problem-solving, SQL, and backend development<br>
-  </t>🔭 Building practical projects to strengthen my development skills<br>
-  </t>📊 Interested in financial markets, trading, and quantitative development<br>
-  </t>🚀 Working toward becoming a capable backend developer and gaining professional IT experience<br>
-  </t>📍 Based in Kathmandu, Nepal<br>
+  - 🎓 Pursuing a Bachelor of Computer Applications (BCA) <br>
+  - 💻 Currently focused on Python programming and software development<br>
+  - 🌱 Learning object-oriented programming, problem-solving, SQL, and backend development<br>
+  - 🔭 Building practical projects to strengthen my development skills<br>
+  - 📊 Interested in financial markets, trading, and quantitative development<br>
+  - 🚀 Working toward becoming a capable backend developer and gaining professional IT experience<br>
+  -📍 Based in Kathmandu, Nepal<br>
+  
+🛠️ Technologies & Tools
+
+Programming Languages<br>
+Python
+
+Java
+
+SQL
+
+Currently Learning
+
+Python OOP
+
+Functions and problem-solving
+
+Error handling and file handling
+
+Database management and SQL
+
+Git and GitHub
+
+Backend development
+
+REST APIs
+
+FastAPI
