@@ -8,7 +8,7 @@ Currently focused on strengthening my Python fundamentals, building practical pr
 
 I believe in learning by building, solving problems, and continuously improving my skills through practical work.
 
-🎯 About Me
+🎯 **About Me**
   - 🎓 Pursuing a Bachelor of Computer Applications (BCA) <br>
   - 💻 Currently focused on Python programming and software development<br>
   - 🌱 Learning object-oriented programming, problem-solving, SQL, and backend development<br>
@@ -19,27 +19,17 @@ I believe in learning by building, solving problems, and continuously improving 
   
 🛠️ Technologies & Tools
 
-Programming Languages<br>
-Python
+**Programming Languages**<br>
+  - Python
+  - Java
+  - SQL
 
-Java
-
-SQL
-
-Currently Learning
-
-Python OOP
-
-Functions and problem-solving
-
-Error handling and file handling
-
-Database management and SQL
-
-Git and GitHub
-
-Backend development
-
-REST APIs
-
-FastAPI
+**Currently Learning**
+  - Python OOP
+  - Functions and problem-solving
+  - Error handling and file handling
+  - Database management and SQL
+  - Git and GitHub
+  - Backend development
+  - REST APIs
+  - FastAPI
