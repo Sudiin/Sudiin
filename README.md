@@ -1,16 +1,25 @@
-## Hi there 👋
+Hi, I'm Sudin 👋
 
-<!--
-**Sudiin/Sudiin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+BCA Student | Aspiring Python Backend Developer
 
-Here are some ideas to get you started:
+I'm a Bachelor of Computer Applications (BCA) student interested in software development, backend engineering, automation, and the intersection of programming and finance.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently focused on strengthening my Python fundamentals, building practical projects, learning backend development, and preparing for my first IT internship.
+
+I believe in learning by building, solving problems, and continuously improving my skills through practical work.
+
+🎯 About Me
+
+🎓 Pursuing a Bachelor of Computer Applications (BCA)
+
+💻 Currently focused on Python programming and software development
+
+🌱 Learning object-oriented programming, problem-solving, SQL, and backend development
+
+🔭 Building practical projects to strengthen my development skills
+
+📊 Interested in financial markets, trading, and quantitative development
+
+🚀 Working toward becoming a capable backend developer and gaining professional IT experience
+
+📍 Based in Kathmandu, Nepal
